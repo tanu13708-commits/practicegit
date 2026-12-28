@@ -24,4 +24,4 @@ Build strong fundamentals in Probability and Statistics and understand how these
 
 ## 📚 Coverage
 
-The repository contains **61 interview/viva questions** covering probability, distributions, descriptive statistics, sampling, estimation, hypothesis testing, statistical tests, correlation, regression, and statistics for ML.
+The repository contains **61 interview/viva questions** covering probability, distributions, descriptive statistics, sampling, estimation, hypothesis testing, statistical tests, correlation, regression, and statistics for ML......
